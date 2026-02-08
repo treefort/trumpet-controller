@@ -1,0 +1,16 @@
+# Arduino CLI build configuration
+# Board: ESP32-D0WD-V3 (ESP32 Dev Module)
+# Core: esp32:esp32 v3.2.0 (https://github.com/espressif/arduino-esp32)
+#
+# Compile:
+#   arduino-cli compile --fqbn esp32:esp32:esp32 .
+#
+# Upload:
+#   arduino-cli upload --fqbn esp32:esp32:esp32 --port <PORT> .
+#
+# Install ESP32 core:
+#   arduino-cli core install esp32:esp32
+#   (or add https://espressif.github.io/arduino-esp32/package_esp32_index.json to board manager URLs)
+
+fqbn: esp32:esp32:esp32
+port: COM4
